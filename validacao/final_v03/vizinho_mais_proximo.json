@@ -1,0 +1,82 @@
+{
+ "Ocimum": {
+  "n_real": 28,
+  "n_sint": 713,
+  "spearman": {
+   "real_para_sint_mediana": 0.9911758018204662,
+   "real_para_outro_real_mediana": 0.9998725519908216,
+   "sint_para_real_mediana": 0.8814055291171754,
+   "real_para_sint_min": 0.3439232084710168
+  },
+  "pearson": {
+   "real_para_sint_mediana": 0.9897696024590257,
+   "real_para_outro_real_mediana": 0.9989225158742303,
+   "sint_para_real_mediana": 0.873220585877204,
+   "real_para_sint_min": 0.45916629849833945
+  }
+ },
+ "Mentha": {
+  "n_real": 22,
+  "n_sint": 786,
+  "spearman": {
+   "real_para_sint_mediana": 0.9181296256265798,
+   "real_para_outro_real_mediana": 0.9970823449154038,
+   "sint_para_real_mediana": 0.9919656539223921,
+   "real_para_sint_min": 0.27447229885382757
+  },
+  "pearson": {
+   "real_para_sint_mediana": 0.9231598036013857,
+   "real_para_outro_real_mediana": 0.9878725506672225,
+   "sint_para_real_mediana": 0.9530342620774661,
+   "real_para_sint_min": 0.31836848158010644
+  }
+ },
+ "Solanum": {
+  "n_real": 17,
+  "n_sint": 528,
+  "spearman": {
+   "real_para_sint_mediana": 0.9613785363243986,
+   "real_para_outro_real_mediana": 0.9412808324767499,
+   "sint_para_real_mediana": 0.9076946225716183,
+   "real_para_sint_min": 0.596515279839636
+  },
+  "pearson": {
+   "real_para_sint_mediana": 0.9696155822592262,
+   "real_para_outro_real_mediana": 0.9627486031325512,
+   "sint_para_real_mediana": 0.9263320161983777,
+   "real_para_sint_min": 0.5906209928692173
+  }
+ },
+ "Mimosa": {
+  "n_real": 7,
+  "n_sint": 517,
+  "spearman": {
+   "real_para_sint_mediana": 0.9110917987270103,
+   "real_para_outro_real_mediana": 0.8872667519999238,
+   "sint_para_real_mediana": 0.8002032346519855,
+   "real_para_sint_min": 0.7379882315368158
+  },
+  "pearson": {
+   "real_para_sint_mediana": 0.9566500053545686,
+   "real_para_outro_real_mediana": 0.9673143732756035,
+   "sint_para_real_mediana": 0.899399960152295,
+   "real_para_sint_min": 0.9002538076134281
+  }
+ },
+ "Drosera": {
+  "n_real": 10,
+  "n_sint": 752,
+  "spearman": {
+   "real_para_sint_mediana": 0.9600276100556775,
+   "real_para_outro_real_mediana": 0.8671008357919251,
+   "sint_para_real_mediana": 0.9266996886247465,
+   "real_para_sint_min": 0.7976490323802378
+  },
+  "pearson": {
+   "real_para_sint_mediana": 0.9813789073353303,
+   "real_para_outro_real_mediana": 0.9296229325687786,
+   "sint_para_real_mediana": 0.9561397108217599,
+   "real_para_sint_min": 0.7801015459661423
+  }
+ }
+}

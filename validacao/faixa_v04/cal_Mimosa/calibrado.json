@@ -1,0 +1,47 @@
+{
+ "crps_inicial": 0.12171523958035758,
+ "crps_final": 0.08125224192187265,
+ "por_especie": {
+  "Mimosa": 0.08125224192187265
+ },
+ "avaliacoes": 29,
+ "especie": "Mimosa",
+ "membros": 24,
+ "config": {
+  "variab": {
+   "CV_INDIVIDUO": 0.5,
+   "CV_VEL": 0.3,
+   "CV_ELETRODO": 0.3,
+   "CV_TECIDO": 0.075,
+   "CV_ARESTA": 0.25,
+   "CV_RECRUTA": 0.3,
+   "RUIDO_MV": 1.5,
+   "TAU_RUIDO": 150.0,
+   "CELULAS": 8,
+   "ASSIMETRIA": 1.2
+  },
+  "deriva": 0.08,
+  "prm": {
+   "Mimosa": {
+    "VP_BOMBA": 2.0,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 800.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 234.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 900.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.2,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.0026,
+    "G_ACOPL": 0.2
+   }
+  },
+  "v_ap": {
+   "Mimosa": 0.004
+  }
+ }
+}

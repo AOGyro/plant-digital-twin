@@ -1,0 +1,91 @@
+{
+  "parametros": {
+    "Ocimum": {
+      "VP_BOMBA": 1.2000000000000002,
+      "TAU_VP_SOBE": 12500.0,
+      "TAU_VP_CAI": 16000.0,
+      "TAU_HCA_FECHA": 2000.0,
+      "TAU_N": 380.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 1200.0,
+      "RECRUTA_TOTAL": 2.6,
+      "VISTA_FATOR": 1.0,
+      "LAM_ELETRODO": 0.01,
+      "G_ACOPL": 0.08
+    },
+    "Mentha": {
+      "VP_BOMBA": 0.32000000000000006,
+      "TAU_VP_SOBE": 2000.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_HCA_FECHA": 2000.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 3000.0,
+      "RECRUTA_TOTAL": 2.6,
+      "VISTA_FATOR": 1.0,
+      "LAM_ELETRODO": 0.01,
+      "G_ACOPL": 0.08
+    },
+    "Solanum": {
+      "VP_BOMBA": 0.32000000000000006,
+      "TAU_VP_SOBE": 2000.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 780.0,
+      "RECRUTA_TOTAL": 2.6,
+      "VISTA_FATOR": 1.5,
+      "LAM_ELETRODO": 0.01,
+      "G_ACOPL": 0.08
+    },
+    "Mimosa": {
+      "VP_BOMBA": 1.2000000000000002,
+      "TAU_VP_SOBE": 5000.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 3000.0,
+      "RECRUTA_TOTAL": 1.04,
+      "VISTA_FATOR": 0.4,
+      "LAM_ELETRODO": 0.015,
+      "G_ACOPL": 0.2
+    },
+    "Drosera": {
+      "VP_BOMBA": 2.0,
+      "TAU_VP_SOBE": 5000.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 1200.0,
+      "RECRUTA_TOTAL": 2.6,
+      "VISTA_FATOR": 1.0,
+      "LAM_ELETRODO": 0.01,
+      "G_ACOPL": 0.032
+    }
+  },
+  "notas_calibracao": {
+    "Ocimum": {
+      "nota_inicial": 0.7986767650111353,
+      "nota_final": 0.9515897578343727
+    },
+    "Mentha": {
+      "nota_inicial": 0.88047436286517,
+      "nota_final": 0.9438384937722312
+    },
+    "Solanum": {
+      "nota_inicial": 0.9024113682411092,
+      "nota_final": 0.9530657523997443
+    },
+    "Mimosa": {
+      "nota_inicial": 0.62020326261635,
+      "nota_final": 0.7818549766675831
+    },
+    "Drosera": {
+      "nota_inicial": 0.7440524717736445,
+      "nota_final": 0.9434010511385026
+    }
+  }
+}

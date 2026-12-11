@@ -1,0 +1,28 @@
+{
+  "nota_inicial": 0.88047436286517,
+  "nota_final": 0.9438384937722312,
+  "por_especie": {
+    "Mentha": 0.9438384937722312
+  },
+  "parametros": {
+    "VP_BOMBA": 0.32000000000000006,
+    "TAU_VP_SOBE": 2000.0,
+    "TAU_VP_CAI": 40000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 900.0,
+    "T_RECRUTA": 3000.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 1.0,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.08
+  },
+  "avaliacoes": 89,
+  "sementes_gemeo": [
+    200,
+    201,
+    202
+  ],
+  "por_especie_calibracao": 3,
+  "especie": "Mentha"
+}

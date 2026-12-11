@@ -1,0 +1,27 @@
+{
+  "nota_inicial": 0.32113504054397346,
+  "nota_final": 0.6157404957331134,
+  "por_especie": {
+    "Mimosa": 0.6157404957331134
+  },
+  "parametros": {
+    "VP_BOMBA": 0.8,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 60000.0,
+    "TAU_HCA_FECHA": 800.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 360.0,
+    "T_RECRUTA": 124.80000000000001,
+    "VISTA_FATOR": 0.42250000000000004,
+    "LAM_ELETRODO": 0.006500000000000001,
+    "G_ACOPL": 0.12
+  },
+  "avaliacoes": 121,
+  "sementes_gemeo": [
+    200,
+    201,
+    202
+  ],
+  "por_especie_calibracao": 3,
+  "especie": "Mimosa"
+}

@@ -1,0 +1,1 @@
+e2_global: 13 passos sem mudança (sessão encerrada antes do último, CV_RECRUTA, que também não mudou na rodada 1); calibrado.json = inicio.json

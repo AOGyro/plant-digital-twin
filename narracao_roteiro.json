@@ -1,0 +1,78 @@
+{
+  "_ajuda": [
+    "Roteiro do modo narração (narracao.py). Edite à vontade; o arquivo precisa continuar sendo JSON válido (aspas duplas, vírgula entre itens, sem vírgula depois do último).",
+    "palavras_por_segundo: ritmo de leitura usado para estimar quanto tempo cada texto fica na tela. Pode ser trocado em cada passo.",
+    "Cada passo tem: texto (o que você lê), duracao (opcional, em segundos; se faltar, é o nº de palavras dividido pelo ritmo) e acoes (o que o simulador faz quando o passo entra).",
+    "As ações rodam em ordem. Cada uma pode esperar: \"espera\": s (segundos depois da ação anterior), \"aos\": s (segundos depois do início do passo) ou \"na_palavra\": \"Palavra\" (quando a leitura estimada chega nessa palavra do texto).",
+    "Ações disponíveis: camera (\"planta\" ou \"alvo\"), especie (nome ou parte do nome; \"pelo_menu\": true mostra o menu do Esc antes), nova_planta (outro indivíduo da mesma espécie), alvo ({\"altura\": fração da altura da planta, \"chegada_s\": segundos simulados até o eletrodo} escolhe a folha e prende o eletrodo no ramo dela), toque ({\"forca\": 1.0}), chama ({\"segundos\": 2.0} isqueiro encostado), contato ({\"segundos\": 15} mão encostada, sem estímulo: traz o ruído de rede), gaiola (true/false), tempo (1, 2, 5, 10 ou 20: aceleração do relógio), osciloscopio ({\"t_div\": s/div, \"v_div\": mV/div ou \"auto\"}), menu (true/false), ferramenta (nome), aviso (texto curto no alto da tela), espera (só espera)."
+  ],
+  "palavras_por_segundo": 2.6,
+  "passos": [
+    {
+      "texto": "Este é o gêmeo digital da interface entre a planta e a máquina. Ele junta três partes: o modelo elétrico da planta, o eletrodo preso nela e a placa de medição, com o amplificador, o filtro e o conversor.",
+      "acoes": [
+        {"camera": "planta"},
+        {"osciloscopio": {"t_div": 5, "v_div": "auto"}}
+      ]
+    },
+    {
+      "texto": "Primeiro eu escolho a espécie. São cinco, as mesmas das gravações reais que usei para validar o modelo. Vou usar a mimosa, que fecha as folhas quando o sinal chega nelas.",
+      "acoes": [
+        {"especie": "mimosa", "pelo_menu": true, "na_palavra": "São"},
+        {"camera": "planta"}
+      ]
+    },
+    {
+      "texto": "O sinal elétrico da planta anda poucos milímetros por segundo. Para não ficar esperando, eu acelero o relógio da simulação em dez vezes. O modelo continua o mesmo.",
+      "acoes": [
+        {"alvo": {"altura": 0.6, "chegada_s": 40}},
+        {"camera": "alvo"},
+        {"tempo": 10, "na_palavra": "acelero"},
+        {"osciloscopio": {"t_div": 10, "v_div": "auto"}}
+      ]
+    },
+    {
+      "texto": "Agora eu toco nesta folha. O toque dispara um potencial de ação, que anda pelo ramo até o eletrodo. Quando ele chega, aparece no osciloscópio, aqui embaixo, como um pico de alguns milivolts.",
+      "acoes": [
+        {"gaiola": false},
+        {"osciloscopio": {"v_div": "auto"}},
+        {"toque": {"forca": 1.0}, "aos": 1.0}
+      ]
+    },
+    {
+      "texto": "Com a mão encostada na planta, o corpo funciona como uma antena e traz o ruído de sessenta hertz da rede elétrica: é essa faixa verde larga. Ligando a gaiola de Faraday, esse ruído cai umas vinte e cinco vezes.",
+      "acoes": [
+        {"gaiola": false},
+        {"osciloscopio": {"v_div": 1.0}},
+        {"contato": {"segundos": 16}},
+        {"gaiola": true, "na_palavra": "Ligando"}
+      ]
+    },
+    {
+      "texto": "Em seguida, aplico uma chama na mesma folha. A resposta muda: depois do pico vem uma onda lenta, o potencial de variação, que fica dezenas de segundos acima da linha de base.",
+      "acoes": [
+        {"osciloscopio": {"v_div": "auto"}},
+        {"chama": {"segundos": 2.0}, "aos": 0.8}
+      ]
+    },
+    {
+      "texto": "Cada execução é diferente. O modelo é probabilístico: cada planta nova sorteia a forma e os parâmetros dentro da faixa das gravações reais usadas na calibração. Por isso esta resposta não repete a anterior.",
+      "acoes": [
+        {"nova_planta": true},
+        {"alvo": {"altura": 0.6, "chegada_s": 40}},
+        {"camera": "alvo"},
+        {"toque": {"forca": 1.0}, "espera": 0.8}
+      ]
+    },
+    {
+      "texto": "O mesmo motor de simulação, sem a parte gráfica, gerou a base de dados sintética do trabalho: cerca de vinte e nove mil ensaios, com várias espécies, estímulos e condições de ambiente.",
+      "acoes": [
+        {"camera": "planta"}
+      ]
+    },
+    {
+      "texto": "Com isso dá para testar a cadeia de medição e gerar dados antes de ter a placa montada. Esse foi o simulador.",
+      "acoes": []
+    }
+  ]
+}

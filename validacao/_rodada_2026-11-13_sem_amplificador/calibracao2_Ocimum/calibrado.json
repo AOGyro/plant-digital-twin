@@ -1,0 +1,28 @@
+{
+  "nota_inicial": 0.7986767650111353,
+  "nota_final": 0.9515897578343727,
+  "por_especie": {
+    "Ocimum": 0.9515897578343727
+  },
+  "parametros": {
+    "VP_BOMBA": 1.2000000000000002,
+    "TAU_VP_SOBE": 12500.0,
+    "TAU_VP_CAI": 16000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_N": 380.0,
+    "TAU_CA": 900.0,
+    "T_RECRUTA": 1200.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 1.0,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.08
+  },
+  "avaliacoes": 89,
+  "sementes_gemeo": [
+    200,
+    201,
+    202
+  ],
+  "por_especie_calibracao": 3,
+  "especie": "Ocimum"
+}

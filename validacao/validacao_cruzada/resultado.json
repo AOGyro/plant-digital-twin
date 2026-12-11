@@ -1,0 +1,138 @@
+{
+  "Mimosa": {
+    "dobras": [
+      {
+        "dobra": 0,
+        "n_teste": 3,
+        "calibrado": {
+          "rho": 0.6099838470841452,
+          "eam": 0.22207358031945507,
+          "nota": 0.38791026676469015
+        },
+        "padrao": {
+          "rho": 0.4415822435795393,
+          "eam": 0.2186675103060995,
+          "nota": 0.2229147332734398
+        },
+        "nota_calibracao": 0.5790332348199756
+      },
+      {
+        "dobra": 1,
+        "n_teste": 3,
+        "calibrado": {
+          "rho": 0.634297579845076,
+          "eam": 0.3750619676641059,
+          "nota": 0.32255168101497295
+        },
+        "padrao": {
+          "rho": 0.5354229419224199,
+          "eam": 0.240826366146321,
+          "nota": 0.35516169070592485
+        },
+        "nota_calibracao": 0.525394392992298
+      },
+      {
+        "dobra": 2,
+        "n_teste": 3,
+        "calibrado": {
+          "rho": 0.6903520214285329,
+          "eam": 0.38219675002776,
+          "nota": 0.3753330670804045
+        },
+        "padrao": {
+          "rho": 0.675660459766306,
+          "eam": 0.20520025193383204,
+          "nota": 0.36809844720382595
+        },
+        "nota_calibracao": 0.6157404957331134
+      }
+    ],
+    "media_calibrado_rho": 0.6448778161192514,
+    "media_calibrado_eam": 0.326444099337107,
+    "media_calibrado_nota": 0.3619316716200225,
+    "media_padrao_rho": 0.5508885484227551,
+    "media_padrao_eam": 0.22156470946208418,
+    "media_padrao_nota": 0.31539162372773016,
+    "decisao": "calibrado (todas as gravações)",
+    "parametros": {
+      "VP_BOMBA": 2.0,
+      "TAU_VP_SOBE": 5000.0,
+      "TAU_VP_CAI": 100000.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 234.0,
+      "T_RECRUTA": 1800.0,
+      "VISTA_FATOR": 0.4,
+      "LAM_ELETRODO": 0.0026000000000000003,
+      "G_ACOPL": 0.2
+    }
+  },
+  "Drosera": {
+    "dobras": [
+      {
+        "dobra": 0,
+        "n_teste": 4,
+        "calibrado": {
+          "rho": 0.784898036824733,
+          "eam": 0.24303834676488478,
+          "nota": 0.5418596900598482
+        },
+        "padrao": {
+          "rho": 0.7850254241512413,
+          "eam": 0.2853267839541276,
+          "nota": 0.5119923686057231
+        },
+        "nota_calibracao": 0.6234131683612415
+      },
+      {
+        "dobra": 1,
+        "n_teste": 3,
+        "calibrado": {
+          "rho": 0.9019921782275193,
+          "eam": 0.08997733006779068,
+          "nota": 0.8120148481597287
+        },
+        "padrao": {
+          "rho": 0.9004890861029065,
+          "eam": 0.08675257798026169,
+          "nota": 0.8137365081226448
+        },
+        "nota_calibracao": 0.5460922779682518
+      },
+      {
+        "dobra": 2,
+        "n_teste": 3,
+        "calibrado": {
+          "rho": 0.718634720736324,
+          "eam": 0.20502076193983038,
+          "nota": 0.5450526488203029
+        },
+        "padrao": {
+          "rho": 0.7182739860313806,
+          "eam": 0.21170180122513274,
+          "nota": 0.5425925023742425
+        },
+        "nota_calibracao": 0.7475291981043121
+      }
+    ],
+    "media_calibrado_rho": 0.8018416452628587,
+    "media_calibrado_eam": 0.17934547959083527,
+    "media_calibrado_nota": 0.6329757290132932,
+    "media_padrao_rho": 0.8012628320951761,
+    "media_padrao_eam": 0.194593721053174,
+    "media_padrao_nota": 0.6227737930342035,
+    "decisao": "calibrado (todas as gravações)",
+    "parametros": {
+      "VP_BOMBA": 1.2000000000000002,
+      "TAU_VP_SOBE": 5000.0,
+      "TAU_VP_CAI": 24000.0,
+      "TAU_HCA_FECHA": 2000.0,
+      "TAU_N": 950.0,
+      "TAU_CA": 900.0,
+      "T_RECRUTA": 780.0,
+      "VISTA_FATOR": 0.65,
+      "LAM_ELETRODO": 0.025,
+      "G_ACOPL": 0.08
+    }
+  }
+}

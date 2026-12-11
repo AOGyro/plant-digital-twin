@@ -1,0 +1,20 @@
+{
+  "especie": "Mentha",
+  "etapa": "por espécie, protocolo antigo (alvo em qualquer nó; drosera ramificada)",
+  "nota_inicial": 0.9191,
+  "nota_final": 0.9253,
+  "avaliacoes": 65,
+  "parametros": {
+    "VP_BOMBA": 0.52,
+    "TAU_VP_SOBE": 12500.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_N": 570.0,
+    "TAU_CA": 3375.0,
+    "T_RECRUTA": 3000.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 1.0,
+    "LAM_ELETRODO": 0.006500000000000001,
+    "G_ACOPL": 0.08
+  }
+}

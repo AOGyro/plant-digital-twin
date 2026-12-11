@@ -1,0 +1,27 @@
+{
+  "nota_inicial": 0.5075339623727424,
+  "nota_final": 0.6234131683612415,
+  "por_especie": {
+    "Drosera": 0.6234131683612415
+  },
+  "parametros": {
+    "VP_BOMBA": 1.2000000000000002,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 24000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 900.0,
+    "T_RECRUTA": 780.0,
+    "VISTA_FATOR": 0.65,
+    "LAM_ELETRODO": 0.025,
+    "G_ACOPL": 0.08
+  },
+  "avaliacoes": 121,
+  "sementes_gemeo": [
+    200,
+    201,
+    202
+  ],
+  "por_especie_calibracao": 3,
+  "especie": "Drosera"
+}

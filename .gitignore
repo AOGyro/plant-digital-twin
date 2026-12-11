@@ -1,0 +1,47 @@
+# Ambientes e saídas de montagem
+.venv/
+venv/
+dist/
+build/
+portatil/
+__pycache__/
+*.pyc
+*.spec
+
+# Notas internas de trabalho (ficam só no disco do autor)
+handoff.md
+tasklist.md
+memory.md
+
+# Configuração local e segredos
+.env
+config.*.json
+!config.exemplo.json
+*.bak
+
+# Dados e saídas pesadas ou temporárias
+*.npz
+!geometria_fisica_ref.npz
+capturas/_apresentacao_tmp/
+narracao_saida/
+resultados_duas_plantas/
+gerador/dados*/
+ensaios/
+
+# Registros de execução e depuração
+*.log
+*_log.txt
+*_err.txt
+*_stdout.txt
+*_stderr.txt
+log.txt
+validacao/depuracao*
+validacao/depuracao/
+validacao/dados_reais/
+
+# Capturas de teste soltas na raiz
+/captura.png
+/carga.png
+/carga_etapas.png
+/eventos.png
+/menu.png

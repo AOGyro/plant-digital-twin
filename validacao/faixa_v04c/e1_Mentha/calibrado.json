@@ -1,0 +1,64 @@
+{
+ "objetivo_inicial": 0.15236790216014312,
+ "objetivo_final": 0.14673837097333642,
+ "por_especie": {
+  "Mentha": 0.14590750433379224,
+  "_crps": 0.14590750433379224,
+  "_dentro": {
+   "Mentha": [
+    0.8673574177823539,
+    0.7540662282623458
+   ]
+  }
+ },
+ "avaliacoes": 45,
+ "especie": "Mentha",
+ "membros": 32,
+ "config": {
+  "variab": {
+   "CV_INDIVIDUO": 0.125,
+   "CV_VEL": 0.3,
+   "CV_ELETRODO": 0.3,
+   "CV_TECIDO": 0.075,
+   "CV_ARESTA": 0.25,
+   "CV_RECRUTA": 0.3,
+   "RUIDO_MV": 1.5,
+   "TAU_RUIDO": 150.0,
+   "CELULAS": 8,
+   "ASSIMETRIA": 1.0,
+   "CV_ESTADO": 0.25,
+   "CV_ESTIMULO": 0.3,
+   "CV_LOCAL": 0.4,
+   "RUIDO_ALFA": 1.75
+  },
+  "deriva": 0.02,
+  "prm": {
+   "Mentha": {
+    "VP_BOMBA": 1.6,
+    "TAU_VP_SOBE": 2000.0,
+    "TAU_VP_CAI": 40000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 190.0,
+    "TAU_CA": 3600.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 2400.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.5,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.2
+   }
+  },
+  "v_ap": {
+   "Mentha": 0.0025
+  },
+  "medida": {
+   "Mentha": {
+    "deriva": 0.05,
+    "alfa": 2.5
+   }
+  }
+ }
+}

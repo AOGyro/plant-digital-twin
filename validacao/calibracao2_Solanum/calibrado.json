@@ -1,0 +1,27 @@
+{
+  "nota_inicial": 0.5383083698197217,
+  "nota_final": 0.7302911574245947,
+  "por_especie": {
+    "Solanum": 0.7302911574245947
+  },
+  "parametros": {
+    "VP_BOMBA": 1.8000000000000003,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 800.0,
+    "TAU_N": 380.0,
+    "TAU_CA": 2250.0,
+    "T_RECRUTA": 1800.0,
+    "VISTA_FATOR": 0.24000000000000005,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.12
+  },
+  "avaliacoes": 121,
+  "sementes_gemeo": [
+    200,
+    201,
+    202
+  ],
+  "por_especie_calibracao": 3,
+  "especie": "Solanum"
+}

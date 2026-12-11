@@ -1,0 +1,991 @@
+{
+  "params": "padrao",
+  "divisao": true,
+  "lotes": [
+    {
+      "especies": {
+        "Ocimum": {
+          "n_real": 29,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9994753281251102,
+            "kendall": 0.9894985106296162,
+            "pearson": 0.9962117503225677
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.9837762876034182,
+          "gemeo_x_cada_real_IC95": [
+            0.8562084603527186,
+            0.9968579816482461
+          ],
+          "real_x_reais_spearman_mediana": 0.9840588798076946
+        },
+        "Mentha": {
+          "n_real": 23,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9690738352195645,
+            "kendall": 0.8608547761863959,
+            "pearson": 0.9491599126705913
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.8274563131964042,
+          "gemeo_x_cada_real_IC95": [
+            0.5737227522051823,
+            0.9615898087789786
+          ],
+          "real_x_reais_spearman_mediana": 0.7868896452783324
+        },
+        "Solanum": {
+          "n_real": 18,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9796516879045526,
+            "kendall": 0.8977940996449995,
+            "pearson": 0.9241325181795776
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7664813003105018,
+          "gemeo_x_cada_real_IC95": [
+            0.4205425426416355,
+            0.9189753041806235
+          ],
+          "real_x_reais_spearman_mediana": 0.7323528920237816
+        },
+        "Mimosa": {
+          "n_real": 6,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.8329314054421029,
+            "kendall": 0.6752519688252338,
+            "pearson": 0.7995945273773412
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.5687930889429673,
+          "gemeo_x_cada_real_IC95": [
+            0.19439385707854775,
+            0.831350892716884
+          ],
+          "real_x_reais_spearman_mediana": 0.6030332508174856
+        },
+        "Drosera": {
+          "n_real": 7,
+          "n_gemeo": 9,
+          "curvas_medias": {
+            "spearman": 0.9406241990044826,
+            "kendall": 0.8433913575713063,
+            "pearson": 0.8987054335966811
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7163121773829956,
+          "gemeo_x_cada_real_IC95": [
+            0.3425822917481566,
+            0.8822259200433111
+          ],
+          "real_x_reais_spearman_mediana": 0.7002243505433721
+        }
+      },
+      "geral": {
+        "curvas_medias": {
+          "spearman": 0.9968617037051174,
+          "kendall": 0.969033827069817,
+          "pearson": 0.9777778417103484
+        },
+        "gemeo_x_cada_real_spearman_mediana": 0.8458049235317957,
+        "gemeo_x_cada_real_IC95": [
+          0.7279257244116105,
+          0.9145683064899904
+        ],
+        "gemeo_x_cada_real_quartis": [
+          0.5264299677591854,
+          0.9859813283338642
+        ],
+        "real_x_reais_spearman_mediana": 0.8467051811465096,
+        "real_x_reais_quartis": [
+          0.5794723239134671,
+          0.9522441117011358
+        ],
+        "n_real": 83,
+        "n_gemeo": 57
+      },
+      "caracteristicas_por_especie": {
+        "largura_meia_s": {
+          "n_especies": 5,
+          "spearman": 0.6,
+          "real": [
+            4.89,
+            2.47,
+            2.07,
+            1.0,
+            3.06
+          ],
+          "gemeo": [
+            15.2,
+            15.33,
+            8.27,
+            9.18,
+            26.84
+          ]
+        },
+        "subida_10_90_s": {
+          "n_especies": 5,
+          "spearman": 0.19999999999999998,
+          "real": [
+            3.64,
+            2.01,
+            2.92,
+            0.38,
+            2.66
+          ],
+          "gemeo": [
+            5.95,
+            6.86,
+            5.51,
+            4.1,
+            8.21
+          ]
+        },
+        "queda_50_s": {
+          "n_especies": 5,
+          "spearman": 0.7999999999999999,
+          "real": [
+            2.63,
+            1.44,
+            1.01,
+            0.64,
+            1.6
+          ],
+          "gemeo": [
+            2.41,
+            2.12,
+            1.65,
+            1.93,
+            3.24
+          ]
+        }
+      },
+      "lote": 1
+    },
+    {
+      "especies": {
+        "Ocimum": {
+          "n_real": 29,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9964939583340761,
+            "kendall": 0.9696618925205046,
+            "pearson": 0.979493514428209
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.9789280322406746,
+          "gemeo_x_cada_real_IC95": [
+            0.8515569337326364,
+            0.9930480375343288
+          ],
+          "real_x_reais_spearman_mediana": 0.9840588798076946
+        },
+        "Mentha": {
+          "n_real": 23,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.8990168873299688,
+            "kendall": 0.7430706328804016,
+            "pearson": 0.9580463055231443
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7818675986629957,
+          "gemeo_x_cada_real_IC95": [
+            0.4954729908635528,
+            0.8845612495428699
+          ],
+          "real_x_reais_spearman_mediana": 0.7868896452783324
+        },
+        "Solanum": {
+          "n_real": 18,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9901939945269543,
+            "kendall": 0.934681846003183,
+            "pearson": 0.9490919076538036
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7586554410778077,
+          "gemeo_x_cada_real_IC95": [
+            0.49606211177859716,
+            0.9350623657754213
+          ],
+          "real_x_reais_spearman_mediana": 0.7323528920237816
+        },
+        "Mimosa": {
+          "n_real": 6,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.8328279054152921,
+            "kendall": 0.6766122332394827,
+            "pearson": 0.7973684353064975
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.5550668385356488,
+          "gemeo_x_cada_real_IC95": [
+            0.19983231908326127,
+            0.8170737992853567
+          ],
+          "real_x_reais_spearman_mediana": 0.6030332508174856
+        },
+        "Drosera": {
+          "n_real": 7,
+          "n_gemeo": 8,
+          "curvas_medias": {
+            "spearman": 0.9395202844758838,
+            "kendall": 0.8244073938058516,
+            "pearson": 0.9137762787164936
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7073812353104068,
+          "gemeo_x_cada_real_IC95": [
+            0.35568709442496144,
+            0.8769685345673448
+          ],
+          "real_x_reais_spearman_mediana": 0.7002243505433721
+        }
+      },
+      "geral": {
+        "curvas_medias": {
+          "spearman": 0.9984536867134105,
+          "kendall": 0.9766456930672871,
+          "pearson": 0.986776794065693
+        },
+        "gemeo_x_cada_real_spearman_mediana": 0.8403348394240766,
+        "gemeo_x_cada_real_IC95": [
+          0.7160022487179827,
+          0.8845612495428699
+        ],
+        "gemeo_x_cada_real_quartis": [
+          0.5447173734694666,
+          0.9389209561379647
+        ],
+        "real_x_reais_spearman_mediana": 0.8467051811465096,
+        "real_x_reais_quartis": [
+          0.5794723239134671,
+          0.9522441117011358
+        ],
+        "n_real": 83,
+        "n_gemeo": 56
+      },
+      "caracteristicas_por_especie": {
+        "largura_meia_s": {
+          "n_especies": 5,
+          "spearman": 0.7999999999999999,
+          "real": [
+            4.89,
+            2.47,
+            2.07,
+            1.0,
+            3.06
+          ],
+          "gemeo": [
+            16.65,
+            14.63,
+            9.62,
+            10.48,
+            28.06
+          ]
+        },
+        "subida_10_90_s": {
+          "n_especies": 5,
+          "spearman": 0.19999999999999998,
+          "real": [
+            3.64,
+            2.01,
+            2.92,
+            0.38,
+            2.66
+          ],
+          "gemeo": [
+            5.16,
+            5.46,
+            3.75,
+            3.51,
+            7.96
+          ]
+        },
+        "queda_50_s": {
+          "n_especies": 5,
+          "spearman": 0.6,
+          "real": [
+            2.63,
+            1.44,
+            1.01,
+            0.64,
+            1.6
+          ],
+          "gemeo": [
+            4.43,
+            2.29,
+            2.01,
+            2.49,
+            29.92
+          ]
+        }
+      },
+      "lote": 2
+    },
+    {
+      "especies": {
+        "Ocimum": {
+          "n_real": 29,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9941711400910476,
+            "kendall": 0.9612071652997105,
+            "pearson": 0.9845375404270552
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.9709036020128469,
+          "gemeo_x_cada_real_IC95": [
+            0.8547438994865671,
+            0.9916040301961999
+          ],
+          "real_x_reais_spearman_mediana": 0.9840588798076946
+        },
+        "Mentha": {
+          "n_real": 23,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9692422626274658,
+            "kendall": 0.8617991594238383,
+            "pearson": 0.9777802018138447
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.8274152777291314,
+          "gemeo_x_cada_real_IC95": [
+            0.5743447227294841,
+            0.9619110189312453
+          ],
+          "real_x_reais_spearman_mediana": 0.7868896452783324
+        },
+        "Solanum": {
+          "n_real": 18,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9864388809807997,
+            "kendall": 0.9150688374750072,
+            "pearson": 0.9541546940435162
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7640103040465219,
+          "gemeo_x_cada_real_IC95": [
+            0.43284036801382897,
+            0.920991132570032
+          ],
+          "real_x_reais_spearman_mediana": 0.7323528920237816
+        },
+        "Mimosa": {
+          "n_real": 6,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.8282585590704197,
+            "kendall": 0.6616365936263109,
+            "pearson": 0.7366140855513283
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.5703203359862425,
+          "gemeo_x_cada_real_IC95": [
+            0.19672503764521623,
+            0.8377966966954999
+          ],
+          "real_x_reais_spearman_mediana": 0.6030332508174856
+        },
+        "Drosera": {
+          "n_real": 7,
+          "n_gemeo": 9,
+          "curvas_medias": {
+            "spearman": 0.9403763844020648,
+            "kendall": 0.8299636838454321,
+            "pearson": 0.9084073487142437
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7161050568029642,
+          "gemeo_x_cada_real_IC95": [
+            0.3486026189046512,
+            0.8989659558335026
+          ],
+          "real_x_reais_spearman_mediana": 0.7002243505433721
+        }
+      },
+      "geral": {
+        "curvas_medias": {
+          "spearman": 0.9970131483546572,
+          "kendall": 0.96986852735953,
+          "pearson": 0.9843025933020725
+        },
+        "gemeo_x_cada_real_spearman_mediana": 0.8317593062432749,
+        "gemeo_x_cada_real_IC95": [
+          0.7161050568029642,
+          0.920991132570032
+        ],
+        "gemeo_x_cada_real_quartis": [
+          0.5481604330952936,
+          0.983481322566214
+        ],
+        "real_x_reais_spearman_mediana": 0.8467051811465096,
+        "real_x_reais_quartis": [
+          0.5794723239134671,
+          0.9522441117011358
+        ],
+        "n_real": 83,
+        "n_gemeo": 57
+      },
+      "caracteristicas_por_especie": {
+        "largura_meia_s": {
+          "n_especies": 5,
+          "spearman": 0.7999999999999999,
+          "real": [
+            4.89,
+            2.47,
+            2.07,
+            1.0,
+            3.06
+          ],
+          "gemeo": [
+            16.91,
+            16.17,
+            8.44,
+            9.22,
+            27.69
+          ]
+        },
+        "subida_10_90_s": {
+          "n_especies": 5,
+          "spearman": 0.49999999999999994,
+          "real": [
+            3.64,
+            2.01,
+            2.92,
+            0.38,
+            2.66
+          ],
+          "gemeo": [
+            6.93,
+            6.24,
+            3.55,
+            3.26,
+            7.16
+          ]
+        },
+        "queda_50_s": {
+          "n_especies": 5,
+          "spearman": 0.19999999999999998,
+          "real": [
+            2.63,
+            1.44,
+            1.01,
+            0.64,
+            1.6
+          ],
+          "gemeo": [
+            2.4,
+            2.27,
+            1.96,
+            3.45,
+            16.63
+          ]
+        }
+      },
+      "lote": 3
+    },
+    {
+      "especies": {
+        "Ocimum": {
+          "n_real": 29,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9986285716522862,
+            "kendall": 0.9804953686701762,
+            "pearson": 0.9879545774454603
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.9801553568640873,
+          "gemeo_x_cada_real_IC95": [
+            0.8582968575255493,
+            0.9974286493093255
+          ],
+          "real_x_reais_spearman_mediana": 0.9840588798076946
+        },
+        "Mentha": {
+          "n_real": 23,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9703430451472773,
+            "kendall": 0.8666634022932226,
+            "pearson": 0.9663069186191213
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.8273375320427918,
+          "gemeo_x_cada_real_IC95": [
+            0.5844118479697766,
+            0.9614009939513778
+          ],
+          "real_x_reais_spearman_mediana": 0.7868896452783324
+        },
+        "Solanum": {
+          "n_real": 18,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9869756242327713,
+            "kendall": 0.917044436283511,
+            "pearson": 0.9398346763423386
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7640346275927901,
+          "gemeo_x_cada_real_IC95": [
+            0.4358067111537754,
+            0.9195816998124778
+          ],
+          "real_x_reais_spearman_mediana": 0.7323528920237816
+        },
+        "Mimosa": {
+          "n_real": 6,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.833842858590013,
+            "kendall": 0.680067898967642,
+            "pearson": 0.8321738442009958
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.5623523206472296,
+          "gemeo_x_cada_real_IC95": [
+            0.1966019717917253,
+            0.8246880476602251
+          ],
+          "real_x_reais_spearman_mediana": 0.6030332508174856
+        },
+        "Drosera": {
+          "n_real": 7,
+          "n_gemeo": 8,
+          "curvas_medias": {
+            "spearman": 0.9465851684422989,
+            "kendall": 0.8393347206920474,
+            "pearson": 0.9290338090414987
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7156340278492908,
+          "gemeo_x_cada_real_IC95": [
+            0.3533435171158337,
+            0.8842075954149348
+          ],
+          "real_x_reais_spearman_mediana": 0.7002243505433721
+        }
+      },
+      "geral": {
+        "curvas_medias": {
+          "spearman": 0.9979997098697216,
+          "kendall": 0.974097196719305,
+          "pearson": 0.9841665858749059
+        },
+        "gemeo_x_cada_real_spearman_mediana": 0.8420431709659429,
+        "gemeo_x_cada_real_IC95": [
+          0.7281283080531986,
+          0.9199198887871199
+        ],
+        "gemeo_x_cada_real_quartis": [
+          0.5556512378181112,
+          0.9850316754176554
+        ],
+        "real_x_reais_spearman_mediana": 0.8467051811465096,
+        "real_x_reais_quartis": [
+          0.5794723239134671,
+          0.9522441117011358
+        ],
+        "n_real": 83,
+        "n_gemeo": 56
+      },
+      "caracteristicas_por_especie": {
+        "largura_meia_s": {
+          "n_especies": 5,
+          "spearman": 0.7999999999999999,
+          "real": [
+            4.89,
+            2.47,
+            2.07,
+            1.0,
+            3.06
+          ],
+          "gemeo": [
+            16.54,
+            15.65,
+            4.52,
+            8.13,
+            26.96
+          ]
+        },
+        "subida_10_90_s": {
+          "n_especies": 5,
+          "spearman": 0.19999999999999998,
+          "real": [
+            3.64,
+            2.01,
+            2.92,
+            0.38,
+            2.66
+          ],
+          "gemeo": [
+            6.45,
+            6.15,
+            3.56,
+            4.06,
+            8.07
+          ]
+        },
+        "queda_50_s": {
+          "n_especies": 5,
+          "spearman": 0.6,
+          "real": [
+            2.63,
+            1.44,
+            1.01,
+            0.64,
+            1.6
+          ],
+          "gemeo": [
+            2.26,
+            2.38,
+            1.8,
+            2.06,
+            17.13
+          ]
+        }
+      },
+      "lote": 4
+    },
+    {
+      "especies": {
+        "Ocimum": {
+          "n_real": 29,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9958581420937855,
+            "kendall": 0.9713159505447425,
+            "pearson": 0.9894114631701746
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.973725467824587,
+          "gemeo_x_cada_real_IC95": [
+            0.8577993049317463,
+            0.9936102359080752
+          ],
+          "real_x_reais_spearman_mediana": 0.9840588798076946
+        },
+        "Mentha": {
+          "n_real": 23,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9705287011203013,
+            "kendall": 0.868403966213735,
+            "pearson": 0.9606277545423856
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.8267711700548639,
+          "gemeo_x_cada_real_IC95": [
+            0.5815234859761159,
+            0.9625369237619423
+          ],
+          "real_x_reais_spearman_mediana": 0.7868896452783324
+        },
+        "Solanum": {
+          "n_real": 18,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.9860154132584223,
+            "kendall": 0.9140634104541561,
+            "pearson": 0.9417014556700687
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7650641559032566,
+          "gemeo_x_cada_real_IC95": [
+            0.5006120136726164,
+            0.9286823790039638
+          ],
+          "real_x_reais_spearman_mediana": 0.7323528920237816
+        },
+        "Mimosa": {
+          "n_real": 6,
+          "n_gemeo": 12,
+          "curvas_medias": {
+            "spearman": 0.8325887424278618,
+            "kendall": 0.6749026808666913,
+            "pearson": 0.8348898769237625
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.5512356587030449,
+          "gemeo_x_cada_real_IC95": [
+            0.20066678703571542,
+            0.8125893552669027
+          ],
+          "real_x_reais_spearman_mediana": 0.6030332508174856
+        },
+        "Drosera": {
+          "n_real": 7,
+          "n_gemeo": 8,
+          "curvas_medias": {
+            "spearman": 0.9448807907818828,
+            "kendall": 0.8356913534908396,
+            "pearson": 0.9185970281902867
+          },
+          "gemeo_x_cada_real_spearman_mediana": 0.7167554967278547,
+          "gemeo_x_cada_real_IC95": [
+            0.34549637564362606,
+            0.8823619473795957
+          ],
+          "real_x_reais_spearman_mediana": 0.7002243505433721
+        }
+      },
+      "geral": {
+        "curvas_medias": {
+          "spearman": 0.9962756145361281,
+          "kendall": 0.9671316766638104,
+          "pearson": 0.9803474171936647
+        },
+        "gemeo_x_cada_real_spearman_mediana": 0.8350797280102047,
+        "gemeo_x_cada_real_IC95": [
+          0.7167554967278547,
+          0.9183510205839392
+        ],
+        "gemeo_x_cada_real_quartis": [
+          0.5505562697887201,
+          0.9849401693340125
+        ],
+        "real_x_reais_spearman_mediana": 0.8467051811465096,
+        "real_x_reais_quartis": [
+          0.5794723239134671,
+          0.9522441117011358
+        ],
+        "n_real": 83,
+        "n_gemeo": 56
+      },
+      "caracteristicas_por_especie": {
+        "largura_meia_s": {
+          "n_especies": 5,
+          "spearman": 0.7,
+          "real": [
+            4.89,
+            2.47,
+            2.07,
+            1.0,
+            3.06
+          ],
+          "gemeo": [
+            14.77,
+            15.88,
+            11.8,
+            8.38,
+            28.4
+          ]
+        },
+        "subida_10_90_s": {
+          "n_especies": 5,
+          "spearman": 0.19999999999999998,
+          "real": [
+            3.64,
+            2.01,
+            2.92,
+            0.38,
+            2.66
+          ],
+          "gemeo": [
+            7.18,
+            6.52,
+            3.7,
+            4.17,
+            7.71
+          ]
+        },
+        "queda_50_s": {
+          "n_especies": 5,
+          "spearman": 0.7999999999999999,
+          "real": [
+            2.63,
+            1.44,
+            1.01,
+            0.64,
+            1.6
+          ],
+          "gemeo": [
+            2.66,
+            2.57,
+            1.82,
+            2.53,
+            17.86
+          ]
+        }
+      },
+      "lote": 5
+    }
+  ],
+  "especies": {
+    "Ocimum (manjericão)": {
+      "G_ACOPL": 0.08,
+      "LAM_ELETRODO": 0.01,
+      "RECRUTA_TOTAL": 2.6,
+      "TAU_CA": 900.0,
+      "TAU_HCA_FECHA": 2000.0,
+      "TAU_N": 380.0,
+      "TAU_VP_CAI": 16000.0,
+      "TAU_VP_SOBE": 12500.0,
+      "T_RECRUTA": 1200.0,
+      "VISTA_FATOR": 1.0,
+      "VP_BOMBA": 1.2
+    },
+    "Mentha (hortelã)": {
+      "G_ACOPL": 0.08,
+      "LAM_ELETRODO": 0.01,
+      "RECRUTA_TOTAL": 2.6,
+      "TAU_CA": 900.0,
+      "TAU_HCA_FECHA": 2000.0,
+      "TAU_N": 950.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_VP_SOBE": 2000.0,
+      "T_RECRUTA": 3000.0,
+      "VISTA_FATOR": 1.0,
+      "VP_BOMBA": 0.32
+    },
+    "Solanum (tomate)": {
+      "G_ACOPL": 0.08,
+      "LAM_ELETRODO": 0.01,
+      "RECRUTA_TOTAL": 2.6,
+      "TAU_CA": 900.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_VP_SOBE": 2000.0,
+      "T_RECRUTA": 780.0,
+      "VISTA_FATOR": 1.5,
+      "VP_BOMBA": 0.32
+    },
+    "Mimosa pudica": {
+      "G_ACOPL": 0.2,
+      "LAM_ELETRODO": 0.015,
+      "RECRUTA_TOTAL": 1.04,
+      "TAU_CA": 900.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_VP_SOBE": 5000.0,
+      "T_RECRUTA": 3000.0,
+      "VISTA_FATOR": 0.4,
+      "VP_BOMBA": 1.2
+    },
+    "Drosera (orvalhinha)": {
+      "G_ACOPL": 0.032,
+      "LAM_ELETRODO": 0.01,
+      "RECRUTA_TOTAL": 2.6,
+      "TAU_CA": 900.0,
+      "TAU_HCA_FECHA": 800.0,
+      "TAU_N": 950.0,
+      "TAU_VP_CAI": 40000.0,
+      "TAU_VP_SOBE": 5000.0,
+      "T_RECRUTA": 1200.0,
+      "VISTA_FATOR": 1.0,
+      "VP_BOMBA": 2.0
+    }
+  },
+  "resumo": {
+    "geral": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9973207726358069,
+        "desvio": 0.0008863101192062644,
+        "min": 0.9962756145361281,
+        "max": 0.9984536867134105
+      },
+      "kendall_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9713553841759499,
+        "desvio": 0.0039033632910073445,
+        "min": 0.9671316766638104,
+        "max": 0.9766456930672871
+      },
+      "pearson_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.982674246429337,
+        "desvio": 0.0035741572828931006,
+        "min": 0.9777778417103484,
+        "max": 0.986776794065693
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.8390043936350591,
+        "desvio": 0.0055934281107859266,
+        "min": 0.8317593062432749,
+        "max": 0.8458049235317957
+      },
+      "teto_real_x_reais": 0.8467051811465096
+    },
+    "Drosera": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9423973654213226,
+        "desvio": 0.003130941306244357,
+        "min": 0.9395202844758838,
+        "max": 0.9465851684422989
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.7144375988147024,
+        "desvio": 0.0039651866294879295,
+        "min": 0.7073812353104068,
+        "max": 0.7167554967278547
+      },
+      "teto_real_x_reais": 0.7002243505433721,
+      "n_real": 7
+    },
+    "Mentha": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9556409462889155,
+        "desvio": 0.03166038265289619,
+        "min": 0.8990168873299688,
+        "max": 0.9705287011203013
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.8181695783372372,
+        "desvio": 0.020295312790658826,
+        "min": 0.7818675986629957,
+        "max": 0.8274563131964042
+      },
+      "teto_real_x_reais": 0.7868896452783324,
+      "n_real": 23
+    },
+    "Mimosa": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.8320898941891379,
+        "desvio": 0.00219394988016665,
+        "min": 0.8282585590704197,
+        "max": 0.833842858590013
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.5615536485630267,
+        "desvio": 0.008343287744815417,
+        "min": 0.5512356587030449,
+        "max": 0.5703203359862425
+      },
+      "teto_real_x_reais": 0.6030332508174856,
+      "n_real": 6
+    },
+    "Ocimum": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9969254280592612,
+        "desvio": 0.0021397462531792186,
+        "min": 0.9941711400910476,
+        "max": 0.9994753281251102
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.9774977493091228,
+        "desvio": 0.005153676271773888,
+        "min": 0.9709036020128469,
+        "max": 0.9837762876034182
+      },
+      "teto_real_x_reais": 0.9840588798076946,
+      "n_real": 29
+    },
+    "Solanum": {
+      "spearman_curvas_medias": {
+        "lotes_validos": 5,
+        "media": 0.9858551201807002,
+        "desvio": 0.003838306998877836,
+        "min": 0.9796516879045526,
+        "max": 0.9901939945269543
+      },
+      "spearman_mediana_por_gravacao": {
+        "lotes_validos": 5,
+        "media": 0.7636491657861757,
+        "desvio": 0.0029681421422215336,
+        "min": 0.7586554410778077,
+        "max": 0.7664813003105018
+      },
+      "teto_real_x_reais": 0.7323528920237816,
+      "n_real": 18
+    }
+  }
+}

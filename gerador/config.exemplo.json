@@ -1,0 +1,16 @@
+{
+  "_comentario": "Copie para config.<NOME-DO-COMPUTADOR>.json (o nome sai de 'echo %COMPUTERNAME%') e ajuste. Caminhos relativos contam a partir desta pasta.",
+  "buffer": "dados",
+  "destino": "dados_enviados",
+  "trabalhadores": 0,
+  "trabalhadores_max": 0,
+  "passo_ms": 1.0,
+  "pre_estimulo_s": 5.0,
+  "janela_min_s": 45.0,
+  "janela_max_s": 180.0,
+  "buffer_livre_min_gb": 20.0,
+  "destino_livre_min_gb": 10.0,
+  "atraso_max_gb": 20.0,
+  "atraso_min_gb": 5.0,
+  "silencio_max_s": 300.0
+}

@@ -1,0 +1,151 @@
+GÊMEO DIGITAL DA INTERFACE PLANTA–MÁQUINA (PMI)
+Instalador para Windows — versão {VERSAO} ({DATA})
+==============================================================================
+
+O QUE É
+-------
+Programa do Trabalho de Conclusão de Curso sobre a interface planta–máquina.
+Tem duas partes:
+
+  * Simulador 3D (gêmeo digital): uma planta em 3D em tempo real. Você aplica
+    estímulos (toque, chama, choque, corte, vento, luz...) e vê no
+    osciloscópio o sinal elétrico calculado por um modelo de eletrofisiologia
+    vegetal, passando pela mesma cadeia de medição projetada no trabalho
+    (eletrodo, amplificador INA333, filtro de 10 Hz, conversor ADS122C04).
+
+  * Gerador de dados: roda o mesmo modelo em lote, em segundo plano, sorteando
+    uma configuração nova a cada ensaio (espécie, estímulo, distância,
+    temperatura, eletrodo...). Cada ensaio vira uma linha numa tabela CSV e um
+    arquivo de áudio WAV com o sinal medido.
+
+O instalador já traz o Python 3.11 e todas as bibliotecas (numpy, scipy,
+moderngl, glfw, Pillow, pandas, matplotlib). Não é preciso instalar Python.
+
+
+REQUISITOS
+----------
+  * Windows 10 ou 11, 64 bits.
+  * Placa de vídeo com OpenGL 3.3 e driver atualizado (qualquer Intel UHD,
+    AMD ou NVIDIA dos últimos ~10 anos serve). Só o simulador 3D precisa
+    disso; o gerador de dados roda só na CPU.
+  * Espaço: {INSTALADO} para o programa, mais o que o gerador produzir
+    (de centenas de MB a alguns GB por hora, conforme os núcleos da CPU).
+  * Não precisa de administrador nem de internet.
+
+Tamanho do instalador: {EXE}
+
+O que já vem pronto e o que se ajusta à sua máquina:
+  * Vem pronto: o Python 3.11 com todas as bibliotecas (numpy, scipy,
+    moderngl, glfw, pillow, pandas, matplotlib) num ambiente isolado, que não
+    mexe em nenhum Python que você já tenha.
+  * Não há nada específico de fabricante para reinstalar: o programa não usa
+    CUDA, ROCm nem similares. O NumPy/SciPy escolhem as instruções do
+    processador (Intel ou AMD) sozinhos, e o 3D usa o OpenGL do driver de
+    vídeo que já está no seu Windows (Intel, AMD ou NVIDIA).
+  * No fim da instalação, adapta_maquina.py detecta o processador e as placas
+    de vídeo, testa o OpenGL 3.3 e escolhe a qualidade do simulador (alta com
+    placa dedicada, média com integrada). Em notebook com duas placas, associa
+    o simulador à placa dedicada. O resultado fica em maquina.json, na pasta
+    do programa. Trocou de placa ou de driver? Rode de novo:
+      portatil\python\python.exe -E -s adapta_maquina.py
+
+
+COMO INSTALAR
+-------------
+1. Baixe PMI_GemeoDigital_Instalador.exe e dê dois cliques.
+   - O Windows pode mostrar "O Windows protegeu o computador" (SmartScreen),
+     porque o arquivo não tem assinatura digital paga. Clique em
+     "Mais informações" e depois em "Executar assim mesmo".
+   - Alguns antivírus desconfiam de instaladores feitos em Python
+     (PyInstaller). Se o seu bloquear, libere o arquivo. Depois de
+     instalado, o código-fonte (.py) fica legível na pasta do programa.
+2. Confira as duas pastas e clique em "Instalar". O instalador leva de
+   meio minuto a dois minutos para descompactar.
+   - Programa (padrão):  %LOCALAPPDATA%\PMI_GemeoDigital
+                         (C:\Users\<você>\AppData\Local\PMI_GemeoDigital)
+   - Dados (padrão):     Documentos\PMI_Dados
+
+Instalação sem perguntas (linha de comando):
+   PMI_GemeoDigital_Instalador.exe /S
+   PMI_GemeoDigital_Instalador.exe --silencioso --destino "D:\PMI" --dados "D:\PMI_Dados"
+   Outras opções: --sem-area-de-trabalho  --sem-atalhos  --log arquivo.txt
+
+
+COMO USAR
+---------
+Ficam no Menu Iniciar, na pasta "Gêmeo digital PMI" (e, se você deixou
+marcado, também na Área de trabalho):
+
+  Gêmeo digital (simulador 3D)   abre o simulador
+  Gêmeo digital (qualidade baixa, máquina fraca)   o mesmo, mais leve
+  Gerador de dados – iniciar     liga o gerador em segundo plano (sem janela;
+                                 continua rodando mesmo fechando tudo)
+  Gerador de dados – situação    mostra se está rodando, o ritmo e o log
+  Gerador de dados – parar       pede para parar com calma (até ~1 minuto)
+  Pasta de dados do gerador      abre a pasta onde os dados ficam
+  Desinstalar ...                remove o programa
+
+Simulador — principais comandos:
+  W A S D andar (Shift corre), Espaço/Q subir/descer, mouse olha
+  Esc         menu (planta e método de captura)
+  0 a 9, -, = escolher a ferramenta (mão, bastão, taser, isqueiro, agulha,
+              ventilador, borrifador, regador, lâmpada, sacudir, arrancar folha)
+  roda do mouse  intensidade;  botão esquerdo  aplica;  botão do meio  eletrodo
+  M           solta/prende o cursor
+  Z / C       escala do osciloscópio;  [ e ]  base de tempo
+  , e .       acelerar o tempo
+A lista completa está em LEIAME.md, na pasta do programa.
+
+Se o simulador não abrir, aparece uma mensagem com o motivo; os detalhes
+ficam em simulador.log, na pasta do programa. Em máquina fraca, use o atalho
+"qualidade baixa".
+
+O gerador usa por padrão metade dos núcleos da CPU e ajusta sozinho; ele
+roda até você mandar parar (ou desligar o computador). Depois de religar o
+computador, use "iniciar" de novo: ele retoma de onde parou.
+
+
+ONDE FICAM OS DADOS
+-------------------
+Na pasta escolhida na instalação (padrão: Documentos\PMI_Dados):
+
+  PMI_Dados\
+     2026-11-11T14\                   uma pasta por hora de produção
+        indice_2026-11-11T14.csv      uma linha por ensaio
+        audio\<id>.wav                o sinal: WAV 32 bits float, 1000 amostras/s,
+                                      2 canais (bruto e saída do conversor), em mV
+
+Enquanto um ensaio está sendo feito, ele nasce na pasta "buffer" dentro da
+pasta do programa e é trazido para a pasta de dados assim que fecha. A tabela
+CSV de cada hora chega quando a hora termina (ou quando o gerador é parado).
+
+Para mudar a pasta de dados depois: pare o gerador e edite "destino" em
+<pasta do programa>\gerador\config.json.
+
+Atenção: se a sua pasta Documentos está no OneDrive, os dados também vão
+para a nuvem. Para evitar, escolha outra pasta na instalação.
+
+
+COMO DESINSTALAR
+----------------
+Qualquer um destes:
+  * Configurações > Aplicativos > Aplicativos instalados > "Gêmeo digital PMI"
+    > Desinstalar;
+  * Menu Iniciar > Gêmeo digital PMI > "Desinstalar o Gêmeo digital PMI".
+
+O desinstalador para o gerador (se estiver rodando), apaga atalhos, a entrada
+em "Aplicativos instalados" e a pasta do programa. A PASTA DE DADOS NÃO É
+APAGADA: apague-a você mesmo se não quiser mais os dados.
+
+Remoção manual (se algo der errado): pare o gerador, apague a pasta
+%LOCALAPPDATA%\PMI_GemeoDigital, a pasta "Gêmeo digital PMI" do Menu Iniciar
+(%APPDATA%\Microsoft\Windows\Start Menu\Programs) e os atalhos da Área de
+trabalho.
+
+
+CÓDIGO-FONTE
+------------
+codigo_fonte_GemeoDigital.zip tem o mesmo programa sem o Python embutido.
+Com Python 3.10 ou superior: rode instalar.bat (cria um ambiente virtual e
+instala as bibliotecas de requisitos.txt) e depois executar.bat. O gerador
+de dados fica em gerador\ (veja gerador\LEIAME.md).

@@ -1,0 +1,150 @@
+{
+ "objetivo_inicial": 0.1730155393990298,
+ "objetivo_final": 0.16156562114496983,
+ "por_especie": {
+  "Ocimum": 0.13554330494298109,
+  "Mentha": 0.1654275959997991,
+  "Solanum": 0.18963279860384835,
+  "Mimosa": 0.07311368275717336,
+  "Drosera": 0.23399766432576935,
+  "_crps": 0.15954300932591425,
+  "_dentro": {
+   "Ocimum": [
+    0.8093923768151325,
+    0.8627416112663205
+   ],
+   "Mentha": [
+    0.8756733114122341,
+    0.7663879138395256
+   ],
+   "Solanum": [
+    0.6541311138212369,
+    0.9187642833647875
+   ],
+   "Mimosa": [
+    0.909566531307858,
+    0.9313858478261487
+   ],
+   "Drosera": [
+    0.7880935938507024,
+    0.8723326246041976
+   ]
+  }
+ },
+ "avaliacoes": 37,
+ "especie": null,
+ "membros": 24,
+ "config": {
+  "variab": {
+   "CV_INDIVIDUO": 0.125,
+   "CV_VEL": 0.3,
+   "CV_ELETRODO": 0.3,
+   "CV_TECIDO": 0.075,
+   "CV_ARESTA": 0.25,
+   "CV_RECRUTA": 0.3,
+   "RUIDO_MV": 1.5,
+   "TAU_RUIDO": 150.0,
+   "CELULAS": 8,
+   "ASSIMETRIA": 1.0,
+   "CV_ESTADO": 0.25,
+   "CV_ESTIMULO": 0.3,
+   "CV_LOCAL": 0.4,
+   "RUIDO_ALFA": 1.75
+  },
+  "deriva": 0.02,
+  "prm": {
+   "Ocimum": {
+    "VP_BOMBA": 0.65,
+    "TAU_VP_SOBE": 2000.0,
+    "TAU_VP_CAI": 40000.0,
+    "TAU_HCA_FECHA": 6000.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 1187.5,
+    "TAU_CA": 900.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 3000.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 1.69,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.12
+   },
+   "Mentha": {
+    "VP_BOMBA": 0.8,
+    "TAU_VP_SOBE": 2000.0,
+    "TAU_VP_CAI": 40000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 190.0,
+    "TAU_CA": 3600.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 2400.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.5,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.2
+   },
+   "Solanum": {
+    "VP_BOMBA": 1.8,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 200.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 190.0,
+    "TAU_CA": 4500.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 3600.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.48,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.01,
+    "G_ACOPL": 0.12
+   },
+   "Mimosa": {
+    "VP_BOMBA": 4.0,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 800.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 234.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 450.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.1,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.0013,
+    "G_ACOPL": 0.13999999999999999
+   },
+   "Drosera": {
+    "VP_BOMBA": 0.6,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 24000.0,
+    "TAU_HCA_FECHA": 2000.0,
+    "TAU_HCA_ABRE": 3500.0,
+    "TAU_N": 950.0,
+    "TAU_CA": 900.0,
+    "TAU_M": 11.0,
+    "T_RECRUTA": 1560.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.325,
+    "V_VP": 0.0025,
+    "G_P": 0.076,
+    "LAM_ELETRODO": 0.025,
+    "G_ACOPL": 0.16
+   }
+  },
+  "v_ap": {
+   "Ocimum": 0.005,
+   "Mentha": 0.005,
+   "Solanum": 0.0045,
+   "Mimosa": 0.004,
+   "Drosera": 0.0032
+  }
+ }
+}

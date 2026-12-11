@@ -1,0 +1,20 @@
+{
+  "especie": "Mimosa",
+  "etapa": "por espécie, protocolo antigo (alvo em qualquer nó; drosera ramificada)",
+  "nota_inicial": 0.6714,
+  "nota_final": 0.773,
+  "avaliacoes": 54,
+  "parametros": {
+    "VP_BOMBA": 0.52,
+    "TAU_VP_SOBE": 5000.0,
+    "TAU_VP_CAI": 100000.0,
+    "TAU_HCA_FECHA": 5000.0,
+    "TAU_N": 570.0,
+    "TAU_CA": 2250.0,
+    "T_RECRUTA": 1200.0,
+    "RECRUTA_TOTAL": 2.6,
+    "VISTA_FATOR": 0.4,
+    "LAM_ELETRODO": 0.006500000000000001,
+    "G_ACOPL": 0.12
+  }
+}

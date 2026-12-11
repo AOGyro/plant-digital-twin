@@ -1,0 +1,8 @@
+# Gêmeo digital — dependências
+# Instalação:  pip install -r requisitos.txt
+# Tudo roda em OpenGL 3.3, que existe tanto na Intel UHD quanto na GTX 1650.
+numpy>=1.24
+scipy>=1.10
+moderngl>=5.8
+glfw>=2.6
+Pillow>=9.5
