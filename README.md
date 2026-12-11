@@ -1,10 +1,10 @@
 # plant-digital-twin
 
-**EN:** Real-time 3D simulator and probabilistic digital twin of plant electrical signals (action and variation potentials), including the full measurement chain (Randles electrode, INA333, 10 Hz filter, ADS122C04). Built for an undergraduate thesis in Electrical Engineering at PUC Goiás, 2026. Windows installer available under Releases. MIT license.
+**EN:** Real-time 3D simulator and probabilistic digital twin of plant electrical signals (action and variation potentials), including the full measurement chain (Randles electrode, INA333, 10 Hz filter, ADS122C04). Built for an undergraduate thesis in Computer Engineering at PUC Goiás, 2026. Windows installer available under Releases. MIT license.
 
 ## Sobre
 
-Gêmeo digital probabilístico dos sinais elétricos de plantas, desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia da PUC Goiás (2026). O simulador mostra uma planta em 3D, deixa o usuário estimulá-la (toque, choque, chama, corte, mudanças de luz, vento, umidade e temperatura) e exibe, em um osciloscópio na tela, o sinal que o eletrodo mediria. O sinal não é gravado: é calculado a cada milissegundo por um modelo de eletrofisiologia vegetal e passa pela mesma cadeia de medição projetada na monografia (eletrodo de Randles, INA333, filtro de 10 Hz, ADS122C04 com SINC³ a 20 amostras por segundo).
+Gêmeo digital probabilístico dos sinais elétricos de plantas, desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia de Computação da PUC Goiás (2026). O simulador mostra uma planta em 3D, deixa o usuário estimulá-la (toque, choque, chama, corte, mudanças de luz, vento, umidade e temperatura) e exibe, em um osciloscópio na tela, o sinal que o eletrodo mediria. O sinal não é gravado: é calculado a cada milissegundo por um modelo de eletrofisiologia vegetal e passa pela mesma cadeia de medição projetada na monografia (eletrodo de Randles, INA333, filtro de 10 Hz, ADS122C04 com SINC³ a 20 amostras por segundo).
 
 A calibração do modelo usou gravações reais da biblioteca de respostas eletrofisiológicas de Madariaga et al. (2024), e o resultado é probabilístico: cada execução dá uma resposta diferente, dentro da faixa observada nas plantas reais. Os detalhes do modelo, das simplificações e da validação estão em [LEIAME.md](LEIAME.md) e em [validacao/LEIAME.md](validacao/LEIAME.md).
 
