@@ -7,8 +7,7 @@ Sem interacao manual e sem janela visivel:
   - sim_osciloscopio.png     : recorte do painel do osciloscopio, sem a linha de leituras (quadro 1920x1080, passo 8)
     (verde = sinal cru, ambar = apos SINC3).
   - sim_menu.png             : menu do Esc (especie e metodo de captura), recorte.
-  - sim_eletrodos.png        : recorte de capturas/eletrodos_3fios.png (gera antes
-    com captura_eletrodos.py se nao existir).
+  - sim_eletrodos.png        : planta ate o ponto +, com referencia na base, - no caule e + junto da folha.
 Uso:  .venv\\Scripts\\python captura_apresentacao.py
 """
 import os
@@ -49,16 +48,31 @@ Image.open(bruto2).convert("RGB").crop((905, 830, 1905, 1044)).save(
     os.path.join(DEST, "sim_osciloscopio.png"))
 
 # --- 2) eletrodos (recorte da captura existente) -------------------------------
-el = os.path.join(AQUI, "capturas", "eletrodos_3fios.png")
-Image.open(el).convert("RGB").crop((340, 240, 1010, 630)).save(
-    os.path.join(DEST, "sim_eletrodos.png"))
-
-# --- 3) menu do Esc ------------------------------------------------------------
 import numpy as np
 import glfw
 import app as A
 
 a = A.App(L, H, "alta", visivel=False)
+# referencia na base, - no caule (~45 %), + junto da folha (segmento 7);
+# vista da planta toda ate o ponto +, tres eletrodos e tres fios separados
+a._aplica_menu("fios:3")
+a.eletrodo = 7
+a.cam.pos = np.array([0.14, 0.43, 0.95])
+a.cam.yaw, a.cam.pitch = -90.0, -2.0
+for _ in range(5):
+    a.passo_fisica(1 / 30)
+    a.anima(1 / 30)
+a.cena.hud(np.zeros((H, L, 4), np.uint8))
+a.ctx.clear(0.07, 0.09, 0.11)
+a.cena.desenha(a.cam.matriz(L / H), np.eye(4), a.dados_render(), None,
+               a.cam.pos, np.array([0.4, 1.0, 0.5]), a.anim_render())
+glfw.poll_events()
+d = a.ctx.screen.read(components=3, alignment=1)
+glfw.swap_buffers(a.win)
+Image.frombytes("RGB", (L, H), d).transpose(Image.FLIP_TOP_BOTTOM).crop(
+    (320, 150, 920, 705)).save(os.path.join(DEST, "sim_eletrodos.png"))
+
+# --- 3) menu do Esc ------------------------------------------------------------
 a.cam.pos = np.array([0.80, 0.55, 0.95])
 a.cam.yaw, a.cam.pitch = -142.0, -10.0
 a._aplica_menu("especie:3")

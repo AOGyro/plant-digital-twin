@@ -33,14 +33,15 @@ import visual as vi
 BORNES_X = 0.200
 BORNES_Y = 0.020
 BORNES_Z = {"+": -0.020, "-": 0.0, "ref": 0.020}
-COR_FIO = {"+": (0.95, 0.12, 0.10), "-": (0.27, 0.27, 0.31),
+COR_FIO = {"+": (0.95, 0.12, 0.10), "-": (0.36, 0.36, 0.42),
            "ref": (0.15, 0.80, 0.25)}
 COR_PONTA = {"prata": (0.82, 0.84, 0.88), "cobre": (0.80, 0.42, 0.20),
              "ouro": (0.95, 0.76, 0.22)}
 COR_GEL = (0.70, 0.88, 0.95)
 COR_CAIXA = (0.12, 0.14, 0.17)
 COR_BORNE_OFF = (0.45, 0.45, 0.47)
-R_FIO = 0.0026
+R_FIO = 0.0034
+DESVIO_Z = {"+": -0.07, "-": 0.0, "ref": 0.07}   # leque dos fios (m)
 REF_NA_TERRA = False               # ver o cabeçalho: False = como em Chatterjee
 ABERTO = (1.0, 0.0, 0.0)           # lado da placa (+x): de onde sai o fio
 
@@ -72,18 +73,33 @@ def pontos(arv, e):
         ref = np.array([0.045, 0.0, 0.040])
         return {"+": (mais, r_mais, e), "-": (menos, 0.0, -1),
                 "ref": (ref, 0.0, -1)}
-    # como em Chatterjee: - no caule, referência no corpo da planta perto
-    # do solo (agulha na base do caule, mais baixa que o -)
-    menos = sm.ini + (sm.fim - sm.ini) * 0.45
+    # como em Chatterjee (Fig. 3.11, tres fios): referencia na base do caule
+    # (logo acima da terra), - no caule bem acima dela (~45 % da altura do
+    # caule, dezenas de cm na planta adulta) e + junto da folha (ponto lido).
     ref = sm.ini + (sm.fim - sm.ini) * 0.10
-    if np.linalg.norm(menos - mais) < 0.022:
-        # + também na base: o grampo - sobe pelo eixo, sem tocar o +
-        eixo = sm.fim - sm.ini
-        eixo = eixo / max(float(np.linalg.norm(eixo)), 1e-9)
-        menos = mais + eixo * 0.022
-    return {"+": (mais, r_mais, e), "-": (menos, r_menos, no),
-            "ref": (ref, r_menos, no)}
-
+    cadeia = [no]
+    while True:
+        fil = [i for i, g in enumerate(arv.segmentos) if g.pai == cadeia[-1]]
+        if len(fil) != 1 or len(cadeia) > 12:
+            break
+        cadeia.append(fil[0])
+    topo = arv.segmentos[cadeia[-1]].fim[1]
+    y_menos = max(0.45 * topo, ref[1] + 0.08)
+    if e in cadeia and abs(mais[1] - y_menos) < 0.05:
+        # + perto do lugar do -: o grampo - desce para ficar separado do +
+        y_menos = max(ref[1] + 0.05, mais[1] - 0.06)
+    menos, no_menos = sm.fim, no
+    for i in cadeia:
+        g = arv.segmentos[i]
+        if g.ini[1] <= y_menos <= g.fim[1] and g.fim[1] > g.ini[1]:
+            f = (y_menos - g.ini[1]) / (g.fim[1] - g.ini[1])
+            menos, no_menos = g.ini + (g.fim - g.ini) * f, i
+            break
+    g = arv.segmentos[no_menos]
+    r_menos = (g.raio_ini + g.raio_fim) / 2
+    r_ref = (sm.raio_ini + sm.raio_fim) / 2
+    return {"+": (mais, r_mais, e), "-": (menos, r_menos, no_menos),
+            "ref": (ref, r_ref, no)}
 
 def _fio(A, B, folga):
     """Pontos do fio de A a B: catenária aproximada por parábola que cai
@@ -200,5 +216,10 @@ def malha(arv, e, fios=3, material="prata", gel=True, intracelular=False):
                          cor, mat=(0.4, 30.0, 0.0))
         B = bornes[nome]
         comp = float(np.linalg.norm(B - saida))
-        _tubo(ac, _fio(saida, B, 0.22 * comp), R_FIO, cor)
+        P = _fio(saida, B, 0.22 * comp)
+        if not REF_NA_TERRA:
+            # abre os tres fios em leque (em z) para nao se sobreporem
+            u = np.linspace(0.0, 1.0, len(P))
+            P[:, 2] += DESVIO_Z[nome] * 4 * u * (1 - u)
+        _tubo(ac, P, R_FIO, cor)
     return ac.fecha()
